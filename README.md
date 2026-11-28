@@ -2,8 +2,6 @@
 
 ###
 
-<p data-importer="text" align="left">My name is ... and I'm a ..., from ....</p>
-
 ###
 
 <h2 data-importer="text" align="left">Hi, I’m Kith! 👋 I’m a Data Science undergraduate, software developer, and IT teacher. I’m currently building ORCHID AI, a research project that uses explainable machine learning to help people understand orchid traits and make informed breeding decisions. Away from the keyboard, you’ll usually find me looking up at the night sky or writing sci-fi worlds of my own. 🔭</h2>
